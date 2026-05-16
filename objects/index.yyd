@@ -1,0 +1,17 @@
+
+o_player
+o_music
+o_follower
+o_collision
+o_interactable_solid
+o_event_text
+o_ulb_ip
+o_spdt
+
+o_camera
+o_interactable
+o_event_greenroom
+o_event_text_solid
+o_sofa
+o_ulb_npc
+o_collision_slope
